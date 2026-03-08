@@ -1,0 +1,9 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.9
+pydantic==2.5.3
+google-cloud-aiplatform # For Vertex AI / Gemini
+google-cloud-texttospeech # For TTS
+google-cloud-storage # For GCS
+psycopg2-binary # For Cloud SQL PostgreSQL
+sqlalchemy # For DB ORM
